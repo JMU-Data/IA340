@@ -22,7 +22,7 @@
 {"@context":"https://schema.org","@type":"WebPage","description":"James Madison University Intelligence Analysis Fall 2026","headline":"IA340 Final Project","url":"https://jmu-data.github.io/IA340/assignments/final-project/final-project.html"}</script>
 <!-- End Jekyll SEO tag -->
 
-    <link rel="stylesheet" href="/IA340/assets/css/style.css?v=12f21b5ad446d622144349b7858200dae3ece5d1">
+    <link rel="stylesheet" href="/IA340/assets/css/style.css?v=ba7e24410750d8ff45b962fa1a5a56129ce49df9">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup Google Analytics -->
@@ -107,7 +107,7 @@
 <h2 id="project-requirements">Project requirements</h2>
 
 <ul>
-  <li><strong>Data collection:</strong> Use <a href="https://jmu-data.github.io/IA340/assignments/lab-8/">Lab 8</a> to collect <strong>200–500 new, unique tweets</strong> after the Final Project is assigned and by December 4. Preserve the original tweet, author, and other available API metadata, including <code class="language-plaintext highlighter-rouge">collection_meta</code>. The instructor will verify the collection dates using <code class="language-plaintext highlighter-rouge">collection_meta.retrieved_at</code>.</li>
+  <li><strong>Data collection:</strong> Use <a href="https://jmu-data.github.io/IA340/assignments/lab-8/">Lab 8</a> to collect <strong>50–500 new, unique tweets</strong> after the Final Project is assigned and by December 4. Preserve the original tweet, author, and other available API metadata, including <code class="language-plaintext highlighter-rouge">collection_meta</code>. The instructor will verify the collection dates using <code class="language-plaintext highlighter-rouge">collection_meta.retrieved_at</code>.</li>
   <li><strong>MongoDB:</strong> Use database <code class="language-plaintext highlighter-rouge">final</code> and collection <code class="language-plaintext highlighter-rouge">tweet_collection</code>.</li>
   <li><strong>LLM processing:</strong> Follow <a href="https://jmu-data.github.io/IA340/modules/module-11/">Lecture 11</a> and <a href="https://jmu-data.github.io/IA340/assignments/lab-11/">Lab 11</a>. Save both results in the corresponding MongoDB documents:
     <ul>
@@ -196,7 +196,7 @@
 <p>The instructor will check <code class="language-plaintext highlighter-rouge">final.tweet_collection</code> for:</p>
 
 <ol>
-  <li><strong>Tweets:</strong> 200–500 unique new tweets, collected within the project period, with the original records and available metadata.</li>
+  <li><strong>Tweets:</strong> 50–500 unique new tweets, collected within the project period, with the original records and available metadata.</li>
   <li><strong>LLM results:</strong> A valid <code class="language-plaintext highlighter-rouge">tweet.reaction</code> value (<code class="language-plaintext highlighter-rouge">happy</code> or <code class="language-plaintext highlighter-rouge">not_happy</code>) and a <code class="language-plaintext highlighter-rouge">tweet.people</code> JSON list for each processed tweet.</li>
   <li><strong>Vector embeddings:</strong> Valid 768-dimensional Gemini embeddings in <code class="language-plaintext highlighter-rouge">tweet.embedding</code> and a working MongoDB Atlas Vector Search index with matching dimensions.</li>
 </ol>
@@ -219,7 +219,7 @@
     <tr>
       <td><strong>Tweets and metadata</strong></td>
       <td style="text-align: right"><strong>10</strong></td>
-      <td>200–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit.</td>
+      <td>50–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit.</td>
     </tr>
     <tr>
       <td><strong>LLM results</strong></td>

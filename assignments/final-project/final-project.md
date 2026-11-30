@@ -26,7 +26,7 @@ All deadlines are at **11:59 PM EST**.
 
 ## Project requirements
 
-- **Data collection:** Use [Lab 8](https://jmu-data.github.io/IA340/assignments/lab-8/) to collect **200–500 new, unique tweets** after the Final Project is assigned and by December 4. Preserve the original tweet, author, and other available API metadata, including `collection_meta`. The instructor will verify the collection dates using `collection_meta.retrieved_at`.
+- **Data collection:** Use [Lab 8](https://jmu-data.github.io/IA340/assignments/lab-8/) to collect **50–500 new, unique tweets** after the Final Project is assigned and by December 4. Preserve the original tweet, author, and other available API metadata, including `collection_meta`. The instructor will verify the collection dates using `collection_meta.retrieved_at`.
 - **MongoDB:** Use database `final` and collection `tweet_collection`.
 - **LLM processing:** Follow [Lecture 11](https://jmu-data.github.io/IA340/modules/module-11/) and [Lab 11](https://jmu-data.github.io/IA340/assignments/lab-11/). Save both results in the corresponding MongoDB documents:
   - `tweet.reaction` — A binary classification with exactly two allowed string values: `happy` or `not_happy`. Use `happy` if the tweet expresses happiness or satisfaction with the election outcome; otherwise, use `not_happy`.
@@ -76,7 +76,7 @@ Submit only the **root URL of your assigned IA340 GitHub repository**. Save `fin
 
 The instructor will check `final.tweet_collection` for:
 
-1. **Tweets:** 200–500 unique new tweets, collected within the project period, with the original records and available metadata.
+1. **Tweets:** 50–500 unique new tweets, collected within the project period, with the original records and available metadata.
 2. **LLM results:** A valid `tweet.reaction` value (`happy` or `not_happy`) and a `tweet.people` JSON list for each processed tweet.
 3. **Vector embeddings:** Valid 768-dimensional Gemini embeddings in `tweet.embedding` and a working MongoDB Atlas Vector Search index with matching dimensions.
 
@@ -88,7 +88,7 @@ Submit only your **working MongoDB connection string** in the private Canvas sub
 
 | Criterion | Points | What is assessed |
 |---|---:|---|
-| **Tweets and metadata** | **10** | 200–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit. |
+| **Tweets and metadata** | **10** | 50–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit. |
 | **LLM results** | **10** | Correctly stored binary reaction values (`happy` or `not_happy`) and JSON lists of mentioned people. |
 | **Embeddings and index** | **10** | Correctly stored 768-dimensional Gemini embeddings and a working, matching Vector Search index. |
 | **Total** | **30** | |

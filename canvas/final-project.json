@@ -149,7 +149,7 @@
       "criteria": [
         {
           "key": "tweets-metadata",
-          "description": "Tweets and metadata: 200–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit.",
+          "description": "Tweets and metadata: 50–500 unique new tweets, original metadata, and valid collection dates. Counts outside the required range receive reduced credit.",
           "points": 10,
           "ratings": [
             {

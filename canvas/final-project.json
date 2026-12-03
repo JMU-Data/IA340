@@ -285,14 +285,14 @@
       "scoring": "ratings",
       "criteria": [
         {
-          "key": "text-summary",
-          "description": "Text summary: Clear, accurate, well-formatted summary of relevant supplementary information.",
-          "points": 5,
+          "key": "report-component-1",
+          "description": "Report component 1: A relevant, accurate, readable, and accessible report component.",
+          "points": 7.5,
           "ratings": [
             {
               "key": "pass",
               "description": "PASS",
-              "points": 5
+              "points": 7.5
             },
             {
               "key": "missing",
@@ -302,31 +302,14 @@
           ]
         },
         {
-          "key": "mind-map",
-          "description": "Mind map: Relevant, readable, and accessible mind map.",
-          "points": 5,
+          "key": "report-component-2",
+          "description": "Report component 2 (different type): A second relevant, accurate, readable, and accessible report component of a different type.",
+          "points": 7.5,
           "ratings": [
             {
               "key": "pass",
               "description": "PASS",
-              "points": 5
-            },
-            {
-              "key": "missing",
-              "description": "MISSING",
-              "points": 0
-            }
-          ]
-        },
-        {
-          "key": "infographic",
-          "description": "Infographic: Relevant, readable, and accessible infographic.",
-          "points": 5,
-          "ratings": [
-            {
-              "key": "pass",
-              "description": "PASS",
-              "points": 5
+              "points": 7.5
             },
             {
               "key": "missing",

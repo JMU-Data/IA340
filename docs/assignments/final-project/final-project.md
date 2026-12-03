@@ -134,26 +134,24 @@ Submit only your **public MongoDB Charts dashboard URL**.
 
 Use NotebookLM to create an interactive report that provides complementary information about the **2026 U.S. midterm elections**. Select relevant outside sources, such as news reports, official election information, or research. There is no required number of sources.
 
-Include **at least two different types of content** in your interactive report, such as:
+Include a **text summary** and **at least two additional components of different types** in your interactive report.
 
-- **Text summary:** A clear, well-organized summary of the election topic that provides context for your Twitter/X analysis.
-- **Mind map:** A relevant, readable mind map.
-- **Infographic:** A relevant, readable visual summary of the topic.
-
-Choose the components available with your account. Other relevant content types included in the interactive report are also acceptable. Neither a mind map nor an infographic is individually required. A paid plan is not required, and additional components do not earn extra points.
+1. **Text summary (required):** A clear, well-organized summary of the election topic that provides context for your Twitter/X analysis.
+2. **Two additional components (your choice):** Examples include a mind map, infographic, video, audio, or other relevant content types available in your account. Choose any two different types; no specific additional type or paid plan is required.
 
 **Example:** [Instructor's interactive report](https://notebook.google.com/notebook/9ea453ed-98fc-45d3-8775-c8c7f90d7f62/artifact/8d4158d0-8889-4c4f-b3b3-999260d8f899)
 
 ### Submit in Canvas
 
-Submit only the **direct URL to your interactive report**, not the main NotebookLM notebook URL. Make sure the instructor can access the report and at least two different types of content.
+Submit only the **direct URL to your interactive report**, not the main NotebookLM notebook URL. Make sure the instructor can access the report, its text summary, and the two additional components.
 
 ### Rubric (15 points)
 
 | Criterion | Points | What is assessed |
 |---|---:|---|
-| **Report component 1** | **7.5** | A relevant, accurate, readable, and accessible report component. |
-| **Report component 2 (different type)** | **7.5** | A second relevant, accurate, readable, and accessible report component of a different type. |
+| **Text summary** | **5** | Clear, accurate, well-formatted summary of relevant supplementary information. |
+| **Additional component 1** | **5** | Relevant, accurate, clear, and accessible additional report content. |
+| **Additional component 2 (different type)** | **5** | Relevant, accurate, clear, and accessible additional report content of a different type. |
 | **Total** | **15** | |
 
 **Grading:** Late submissions, inaccessible reports, or submission of the main notebook URL instead of the interactive report URL receive **0 points**.
